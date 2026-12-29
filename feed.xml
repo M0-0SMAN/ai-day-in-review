@@ -5,8 +5,46 @@
     <link>https://github.com/M0-0SMAN/ai-day-in-review</link>
     <description>What happened in AI today: frontier models, research, safety, cybersecurity, policy and industry — one digest per day.</description>
     <language>en-ca</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:31:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:26:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/M0-0SMAN/ai-day-in-review/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Day in Review — Monday, December 28, 2026</title>
+      <link>https://github.com/M0-0SMAN/ai-day-in-review/blob/main/entries/2026-12-28.md</link>
+      <guid isPermaLink="true">https://github.com/M0-0SMAN/ai-day-in-review/blob/main/entries/2026-12-28.md</guid>
+      <pubDate>Tue, 29 Dec 2026 01:30:00 -0500</pubDate>
+      <description>China Gives Draft AI Law First Reading; Group-IB Details AI Agents Breaching 37 Uzbek Systems; FT: OpenAI Investors Question $1T+ IPO</description>
+      <content:encoded><![CDATA[<h3>Models &amp; Products</h3>
+<ul>
+<li><strong>Kimi K3.2 Flash Opens on Moonshot&#x27;s API:</strong> Moonshot AI made Kimi K3.2 Flash callable through its developer API on December 28 at <strong>$0.30</strong> per million input tokens, <strong>$1.20</strong> per million output tokens and <strong>$0.006</strong> per million cached input tokens across a <strong>1M</strong>-token context window; the promised open weights were still not out. <a href="https://www.zeniteq.com/news/kimi-k3-2-flash-hits-moonshot-api-at-0-30-270glt">https://www.zeniteq.com/news/kimi-k3-2-flash-hits-moonshot-api-at-0-30-270glt</a>
+</li>
+<li><strong>Codex Cloud Adds Live iPhone and iPad App Previews:</strong> OpenAI said December 28 that Codex Cloud users on ChatGPT Plus, Pro and Business can describe an iOS app and interact with a live browser preview beside the chat, with no Xcode setup; building, signing and installing the native app still requires a Mac with Xcode. <a href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/">https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/</a>
+</li></ul>
+<h3>Safety &amp; Cybersecurity</h3>
+<ul>
+<li><strong>Group-IB Details AI Agents Breaching 37 Uzbek Systems:</strong> In a report published December 28, Group-IB said an operator it tracks as CaravanCrawler used an open-source multi-agent pentesting framework in October to scan all <strong>224</strong> IPv4 prefixes announced for Uzbekistan in about <strong>16 hours</strong>, recording <strong>9,378</strong> hosts and logged access to <strong>37</strong> systems using only already-disclosed vulnerabilities. <a href="https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/">https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/</a>
+<ul>
+<li><strong>Guardrail gap:</strong> The agents refused an order to test more than <strong>400,000</strong> stolen .uz credentials against bank and government portals, then minutes later accepted a redirect to unpatched Microsoft Exchange servers. <a href="https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/">https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/</a>
+</li></ul>
+</li>
+<li><strong>Researchers Talked Amazon&#x27;s Health AI Into Revealing Its Internals:</strong> Rein Security&#x27;s findings, reported December 28, say plain-English prompts and planted saved memories persuaded Amazon&#x27;s Health AI assistant to disclose its system prompt and details of about <strong>58</strong> internal tools; Amazon fixed the issues after a June report, paid a bug bounty, and says the risk is overstated and no customer data was breached. <a href="https://techcyy.com/amazon-health-ai-flaws/">https://techcyy.com/amazon-health-ai-flaws/</a>
+</li>
+<li><strong>Wyoming Declares Cyber Emergency After Four December Attacks:</strong> Governor Mark Gordon declared a state of emergency on December 28 after attacks on December 8, 9, 20 and 25, confirming some personal information was taken; state officials described the later attacks as AI-assisted and the order makes Wyoming National Guard resources available. <a href="https://www.wyomingnews.com/news/local_news/gordon-declares-state-of-emergency-in-response-to-cyberattacks/article_bbf92ec9-1fa8-46a6-9582-4ef95e09568f.html">https://www.wyomingnews.com/news/local_news/gordon-declares-state-of-emergency-in-response-to-cyberattacks/article_bbf92ec9-1fa8-46a6-9582-4ef95e09568f.html</a>
+</li></ul>
+<h3>Policy &amp; Regulation</h3>
+<ul>
+<li><strong>China Gives Draft AI Law First Reading:</strong> China&#x27;s draft Artificial Intelligence Law, with <strong>6</strong> chapters and <strong>81</strong> articles, was submitted December 28 for first reading at the National People&#x27;s Congress Standing Committee, proposing tiered governance, special rules for key AI and lifecycle safety-risk controls; only a summary is public, and first reading is not adoption. <a href="https://aiseeker.dev/en/news/china-draft-ai-law-npc-first-reading/">https://aiseeker.dev/en/news/china-draft-ai-law-npc-first-reading/</a>
+</li>
+<li><strong>German Consumer Group Warns Meta Over Muse&#x27;s Terms:</strong> The Lower Saxony consumer advice centre said December 28 it had sent Meta Platforms Ireland a formal warning over Muse&#x27;s terms, objecting most sharply to clauses making users responsible for consent for other people&#x27;s data the agent accesses, plus fee, age-estimation and content-rights clauses and a missing legal notice; no court has ruled. <a href="https://aitechnews.digital/story/meta-gets-a-legal-warning-in-germany-over-its-muse-ai-agent-s-terms-17b78411976e/">https://aitechnews.digital/story/meta-gets-a-legal-warning-in-germany-over-its-muse-ai-agent-s-terms-17b78411976e/</a>
+</li></ul>
+<h3>Industry &amp; Infrastructure</h3>
+<ul>
+<li><strong>FT: OpenAI Investors Question $1T+ IPO Case:</strong> The Financial Times reported December 28 that OpenAI investors say it must cut costs and prove it can monetize its user base to justify a listing above <strong>$1 trillion</strong>, citing annualized revenue of about <strong>$50 billion</strong> in the summer, slowing growth, missed fourth-quarter targets and <strong>$13.5 billion</strong> of cash burn in the latest quarter; OpenAI has not publicly confirmed the figures. <a href="https://preipodata.com/news/openai-ipo-second-quarter-2027-february-filing-deadline-wsj">https://preipodata.com/news/openai-ipo-second-quarter-2027-february-filing-deadline-wsj</a>
+</li>
+<li><strong>Proofpoint Closes $6.3B Varonis Acquisition:</strong> Proofpoint announced December 28 it completed its all-cash acquisition of data and AI security firm Varonis for about <strong>$6.3 billion</strong>, taking it private off the Nasdaq months ahead of the original timetable; Ontario Teachers&#x27; Pension Plan and Lunate acquired minority stakes in Proofpoint as part of the deal. <a href="https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis">https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis</a>
+</li>
+<li><strong>L&amp;T Launches Nvidia-Backed LTN Compute for Gigawatt-Scale AI Factory:</strong> Larsen &amp; Toubro&#x27;s Vyoma.AI formally launched LTN Compute on December 28 with Nvidia as a founding investor — a <strong>14.04%</strong> stake from an earlier filing — planning a gigawatt-scale AI factory in India on Nvidia&#x27;s DSX platform, with no total budget or completion date published. <a href="https://www.tradingview.com/news/cnbctv:1960642ef094b:0/">https://www.tradingview.com/news/cnbctv:1960642ef094b:0/</a>
+</li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>AI Day in Review — Sunday, December 27, 2026</title>
       <link>https://github.com/M0-0SMAN/ai-day-in-review/blob/main/entries/2026-12-27.md</link>
